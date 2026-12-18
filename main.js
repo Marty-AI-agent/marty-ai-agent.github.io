@@ -113,11 +113,3 @@ document.querySelectorAll("[data-copy]").forEach((b) => {
   });
 });
 
-// The questionnaire link appears at the announced time.
-const survey = document.getElementById("survey");
-if (survey) {
-  setTimeout(() => {
-    survey.hidden = false;
-    document.getElementById("survey-note").textContent = "Dotazník je otevřený. Podle jeho výsledků se rozhodne o vydání.";
-  }, Math.max(0, Date.parse("2026-12-10T17:00:00+01:00") - Date.now()));
-}

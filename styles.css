@@ -306,5 +306,7 @@ kbd { font: 500 .85em/1 var(--mono, ui-monospace, monospace); border: 1px solid 
 .drop__date { display: flex; flex-direction: column; margin: 24px 0 12px; }
 .drop__date span { font-family: var(--mono); letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; color: var(--muted); }
 .drop__date strong { font-family: var(--serif); font-weight: 300; font-size: clamp(3.5rem, 16vw, 6rem); line-height: 1.05; color: var(--gold); }
+.drop__honest { margin: 26px auto 0; max-width: 460px; padding: 14px 18px; border: 1px solid var(--line); border-left: 2px solid var(--gold); border-radius: 12px; text-align: left; font-size: .95rem; color: var(--ink); background: rgba(255, 255, 255, .02); }
+.drop__honest strong { color: var(--gold-2); }
 .drop__perk { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 20px; font-size: .9rem; color: var(--muted); }
 .drop__perk strong { color: var(--ink); font-size: 1.05rem; }
