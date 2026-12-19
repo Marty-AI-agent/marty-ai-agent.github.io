@@ -326,3 +326,21 @@ kbd { font: 500 .85em/1 var(--mono, ui-monospace, monospace); border: 1px solid 
   .drop__perk { grid-row: 4 / span 2; align-self: center; margin-top: 0; font-size: 1rem; }
   .drop img { margin: 0 0 14px; }
 }
+
+/* brand character Mikina: static poses with a light idle animation (CSS only) */
+.avatar--nav { width: 36px; height: 36px; margin-right: 8px; }
+.mikina { display: block; height: auto; max-width: 100%; }
+.mikina--hero { display: none; }
+img.mikina--notice { width: 64px; margin: 0 auto 12px; }
+img.mikina--drop { width: 96px; margin: 0 auto 10px; transform-origin: 50% 100%; }
+.mikina--foot { display: inline-block; width: 22px; vertical-align: bottom; margin-right: 10px; }
+.mikina--bob { animation: mikina-bob 3.4s ease-in-out infinite alternate; }
+.mikina--breath { animation: mikina-breath 4s ease-in-out infinite alternate; }
+@keyframes mikina-bob { to { transform: translateY(-8px); } }
+@keyframes mikina-breath { to { transform: scaleY(1.03) scaleX(.99); } }
+@media (prefers-reduced-motion: reduce) { .mikina--bob, .mikina--breath { animation: none; } }
+@media (min-width: 861px) {
+  .mikina--hero { display: block; position: absolute; right: calc(var(--edge) + min(400px, 28vw)); bottom: 150px; width: 150px; z-index: 2; pointer-events: none; }
+  img.mikina--notice { width: 84px; margin: 0; }
+  img.mikina--drop { width: 120px; margin: 0 0 14px; }
+}

@@ -27,7 +27,7 @@
 <header class="nav" id="nav">
   <div class="wrap nav__in">
     <a class="mark" href="#top" aria-label="Marty, na začátek stránky">
-      <img src="logo.png" alt="" width="36" height="36" style="display:inline-block;vertical-align:middle;margin-right:8px;border-radius:50%">
+      <span class="avatar avatar--nav" data-orb="searching" aria-hidden="true"></span>
       Marty
     </a>
     <nav aria-label="Hlavní">
@@ -49,6 +49,7 @@
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap hero__in">
+      <img class="mikina mikina--hero mikina--bob" src="mikina-wave.png" alt="" width="336" height="508" aria-hidden="true">
       <div class="hero__orb" data-orb="searching" data-opts='{"latRings":19,"lonDensity":50}' aria-hidden="true"></div>
       <p class="eyebrow" data-enter>AI asistent pro lidi s více projekty</p>
       <h1 id="hero-h" class="hero__title" data-enter>Marty</h1>
@@ -249,7 +250,7 @@
   <section class="sec" id="instalace" aria-labelledby="inst-h">
     <div class="wrap install">
       <aside class="notice">
-        <img src="logo.png" alt="" width="56" height="56">
+        <img class="mikina mikina--notice" src="mikina-think.png" alt="" width="290" height="508" loading="lazy">
         <p class="notice__title">Marty zatím nejde stáhnout</p>
         <p>Teď běží jen předregistrace. Jestli Marty vyjde, záleží na tom, kolik lidí dotazník vyplní.</p>
         <a class="btn btn--full" href="#cekaci-listina">Přejít na dotazník ↓</a>
@@ -336,7 +337,7 @@
     <div class="hero__glow hero__glow--low" aria-hidden="true"></div>
     <div class="wrap close__in">
       <div class="drop">
-        <img src="logo.png" alt="" width="72" height="72">
+        <img class="mikina mikina--drop mikina--breath" src="mikina-front.png" alt="" width="290" height="508" loading="lazy">
         <p class="eyebrow">Předregistrace</p>
         <h2 id="cl-h" class="statement">Řekněte, jestli má Marty vyjít.</h2>
         <p id="survey-note">Krátký dotazník zabere pár minut. Podle odpovědí se rozhodne, jestli Marty vyjde.</p>
@@ -354,7 +355,7 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <p class="mark mark--sm">Marty</p>
+    <p class="mark mark--sm"><img class="mikina mikina--foot" src="mikina-wave.png" alt="" width="336" height="508" loading="lazy" aria-hidden="true">Marty</p>
     <p>Marty běží v Claude Code. Není vytvořen ani schválen společností Anthropic. Claude je ochranná známka společnosti Anthropic.</p>
   </div>
 </footer>
